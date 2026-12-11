@@ -41,9 +41,9 @@ Thesis image files:
 
 Confirmed source paths:
 
-- Heatmap renderer: [render_weekly_astar_accessibility_heatmaps.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/render_weekly_astar_accessibility_heatmaps.py:473)
+- Heatmap renderer: [render_weekly_astar_accessibility_heatmaps.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/figures/render_weekly_astar_accessibility_heatmaps.py)
 - Heatmap artifact: [LBR_weekly_accessibility_impact_heatmap.png](/Users/gk/Code/super-duper-disser/equatorial/outputs/astar_accessibility_weekly/cluster_connected_allclusters_10small_3large_3ports_3airports_delta_minutes_heatmaps/LBR_weekly_accessibility_impact_heatmap.png)
-- Precip renderer: [render_lbr_precip_grid_figure.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/render_lbr_precip_grid_figure.py:28)
+- Precip renderer: [render_lbr_precip_grid_figure.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/figures/render_lbr_precip_grid_figure.py)
 
 Confidence:
 
@@ -59,9 +59,8 @@ Thesis image files:
 
 Likely source scripts:
 
-- [render_paper_country_mechanism_full.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/render_paper_country_mechanism_full.py:965)
-- [render_paper_country_mechanism_full.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/render_paper_country_mechanism_full.py:986)
-- [render_paper_rainfall_mechanism_experiment.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/render_paper_rainfall_mechanism_experiment.py:450)
+- [render_paper_country_mechanism_full.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/figures/render_paper_country_mechanism_full.py)
+- [render_paper_rainfall_mechanism_experiment.py](/Users/gk/Code/super-duper-disser/equatorial/scripts/figures/render_paper_rainfall_mechanism_experiment.py)
 
 Notes:
 

@@ -1,13 +1,16 @@
 from __future__ import annotations
 
 import importlib.util
+import sys
 import unittest
 from pathlib import Path
 
 import pandas as pd
 
 
-SCRIPT_PATH = Path("/Users/gk/Code/super-duper-disser/equatorial/scripts/render_paper_rainfall_mechanism_experiment.py")
+EQUATORIAL = Path(__file__).resolve().parents[1] / "equatorial"
+sys.path.insert(0, str(EQUATORIAL))
+SCRIPT_PATH = EQUATORIAL / "scripts" / "figures" / "render_paper_rainfall_mechanism_experiment.py"
 SPEC = importlib.util.spec_from_file_location("render_paper_rainfall_mechanism_experiment", SCRIPT_PATH)
 MODULE = importlib.util.module_from_spec(SPEC)
 assert SPEC is not None and SPEC.loader is not None
